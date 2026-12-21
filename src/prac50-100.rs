@@ -1,6 +1,55 @@
 fn main() {
     println!("here i will make the exercises from 51 t0 100\nenjoy...\n");
     exercise_51();
+    exercise_52();
+    exercise_53();
+    exercise_54();
+    exercise_55();
+    exercise_56();
+    exercise_57();
+    exercise_58();
+    exercise_59();
+    exercise_60();
+    exercise_61();
+    exercise_62();
+    exercise_63();
+    exercise_64();
+    exercise_65();
+    exercise_66();
+    exercise_67();
+    exercise_68();
+    exercise_69();
+    exercise_70();
+    exercise_71();
+    exercise_72();
+    exercise_73();
+    exercise_74();
+    exercise_75();
+    exercise_76();
+    exercise_77();
+    exercise_78();
+    exercise_79();
+    exercise_80();
+    exercise_81();
+    exercise_82();
+    exercise_83();
+    exercise_84();
+    exercise_85();
+    exercise_86();
+    exercise_87();
+    exercise_88();
+    exercise_89();
+    exercise_90();
+    exercise_91();
+    exercise_92();
+    exercise_93();
+    exercise_94();
+    exercise_95();
+    exercise_96();
+    exercise_97();
+    exercise_98();
+    exercise_99();
+    exercise_100();
 }
 
 // exercise 51
@@ -13,4 +62,5 @@ fn exercise_51() {
 }
 
 fn borrow_object(s: &mut String) {}
+
 
