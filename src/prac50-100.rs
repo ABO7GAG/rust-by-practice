@@ -122,4 +122,16 @@ fn exercise_56() {
     println!("Exercise 56: Success!");
 }
 
+// exercise 57
+fn exercise_57() {
+    let mut s = String::from("hello");
+    s.push(',');
+    s.push_str(" world");
+    s += "!";
+
+    println!("{}", s);
+
+    println!("Exercise 57: Success!");
+}
+
 
