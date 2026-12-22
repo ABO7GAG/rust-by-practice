@@ -76,3 +76,20 @@ fn exercise_52() {
 
     println!("Exercise 52: Success!");
 }
+
+
+// exercise 53
+fn exercise_53() {
+    let mut s = String::from("hello, ");
+
+    let r1 = &mut s;
+    let r2 = &mut s;
+    let r3 = r1;
+
+    println!("{}", r1);
+
+    // Add one line below to make a compiler error: cannot borrow `s` as mutable more than once at a time
+    // You can't use r1 and r2 at the same time
+
+    println!("Exercise 53: Success!");
+}
