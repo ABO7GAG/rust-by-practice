@@ -63,4 +63,16 @@ fn exercise_51() {
 
 fn borrow_object(s: &mut String) {}
 
+// exercise 52
+fn exercise_52() {
+    let mut s = String::from("hello, ");
 
+    let r1 = &mut s;
+    r1.push_str("world");
+    let r2 = &mut s;
+    r2.push_str("!");
+
+    //println!("{}", r1);
+
+    println!("Exercise 52: Success!");
+}
