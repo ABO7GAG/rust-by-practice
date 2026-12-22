@@ -111,4 +111,15 @@ fn greetings(s: &str) {
     println!("{}", s);
 }
 
+// exercise 56
+fn exercise_56() {
+    let mut s = String::from("");
+    s.push_str("hello, world");
+    s.push('!');
+
+    assert_eq!(s, "hello, world!");
+
+    println!("Exercise 56: Success!");
+}
+
 
