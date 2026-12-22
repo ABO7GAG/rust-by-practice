@@ -92,4 +92,11 @@ fn exercise_53() {
     println!("Exercise 53: Success!");
 }
 
+// exercise 54
+fn exercise_54() {
+    let s: &str = "hello, world";
+
+    println!("Exercise 54: Success!");
+}
+
 
