@@ -86,10 +86,10 @@ fn exercise_53() {
     let r2 = &mut s;
     let r3 = r1;
 
-    println!("{}", r1);
-
     // Add one line below to make a compiler error: cannot borrow `s` as mutable more than once at a time
     // You can't use r1 and r2 at the same time
 
     println!("Exercise 53: Success!");
 }
+
+
