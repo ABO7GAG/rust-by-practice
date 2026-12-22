@@ -99,4 +99,16 @@ fn exercise_54() {
     println!("Exercise 54: Success!");
 }
 
+// exercise 55
+fn exercise_55() {
+    let s: &str = "hello, world".into();
+    greetings(s);
+
+    println!("Exercise 55: Success!");
+}
+
+fn greetings(s: &str) {
+    println!("{}", s);
+}
+
 
