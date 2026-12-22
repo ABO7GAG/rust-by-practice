@@ -154,4 +154,16 @@ fn exercise_59() {
     println!("Exercise 59: Success!");
 }
 
+// exercise 60
+fn exercise_60() {
+    let s = "hello, world";
+    greetings(s.to_string());
+
+    println!("Exercise 60: Success!");
+}
+
+fn greetings(s: String) {
+    println!("{}", s);
+}
+
 
