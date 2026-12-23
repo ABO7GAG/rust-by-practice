@@ -186,4 +186,14 @@ fn exercise_62() {
     println!("Exercise 62: Success!");
 }
 
+// exercise 63
+fn exercise_63() {
+    for c in "你好，世界".chars() {
+        println!("{}", c)
+    }
+
+    println!("Exercise 63: Success!");
+}
+
+
 
